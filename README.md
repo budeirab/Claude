@@ -10,3 +10,12 @@ A single-page community CRM for Masjid Al Momineen, in `crm/index.html`.
 - **Follow-ups**: welcome calls, hospital visits, condolences and pledge reminders, with due dates and overdue flags.
 
 When published as a Claude artifact it uses the shared artifact database, so everyone with Contributor access sees the same records. Opened directly in a browser, it saves records in that browser's local storage instead.
+
+# Glint
+
+A social app in `social/index.html`: a photo and video feed, 24-hour stories, full-screen reels, view-once snaps and direct messages, explore and search, profiles, follows, likes, comments, saves and an activity tab.
+
+- **Published as a Claude artifact**, it is a real shared space: everyone the owner shares it with as a Contributor can post, follow, like, comment and message, and Viewers can browse. Photos and videos up to 20 MB are stored with the artifact. "Suggest captions" asks Claude for caption ideas.
+- **Opened directly in a browser**, it runs a demo with sample people and posts, saved only in that browser.
+- Feed ends at "You're all caught up", the Following feed is always newest first, and Settings has an optional daily-time reminder and a switch to hide like counts.
+- Messages are stored in the shared space and are not end-to-end encrypted.
