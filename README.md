@@ -10,3 +10,7 @@ A single-page community CRM for Masjid Al Momineen, in `crm/index.html`.
 - **Follow-ups**: welcome calls, hospital visits, condolences and pledge reminders, with due dates and overdue flags.
 
 When published as a Claude artifact it uses the shared artifact database, so everyone with Contributor access sees the same records. Opened directly in a browser, it saves records in that browser's local storage instead.
+
+## Automation: New masjid event
+
+`automation/new-event/` turns a flyer dropped into a Google Drive folder into a website event, a Facebook post, an Instagram post and a WhatsApp broadcast. It runs as the **New masjid event** GitHub Action. Setup and volunteer instructions: [automation/new-event/README.md](automation/new-event/README.md).

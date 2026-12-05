@@ -1,0 +1,7 @@
+anthropic>=2.17
+pydantic>=2
+requests>=2.31
+google-api-python-client>=2.130
+google-auth>=2.29
+pillow>=10
+pymupdf>=1.24
